@@ -10,12 +10,7 @@
   <img src="https://komarev.com/ghpvc/?username=Nikelroid&label=Profile%20Views&color=0e75b6&style=for-the-badge">
 </p>
 
-<p align="center">
-  <a href="https://github.com/Nikelroid?tab=repositories">
-    <img height="170em" src="https://github-readme-stats-lilac-nu-21.vercel.app/api?username=Nikelroid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-    <img height="170em" src="https://github-readme-stats-lilac-nu-21.vercel.app/api/top-langs/?username=Nikelroid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-  </a>
-</p>
+
 
 ---
 
